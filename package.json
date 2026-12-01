@@ -1,0 +1,11 @@
+{
+  "name": "plataforma-control-acceso",
+  "version": "0.7.0",
+  "private": true,
+  "type": "module",
+  "description": "Plataforma de control de acceso del laboratorio (Partes 7, 8 y 9: IoT, red/ACL y auditoría)",
+  "scripts": {
+    "test": "node tests/run-tests.mjs",
+    "start": "python3 -m http.server 8080"
+  }
+}
